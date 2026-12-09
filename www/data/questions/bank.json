@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "school": "COMPLEXE SCOLAIRE SAINT THOMAS",
+  "targetQuestionsPerClass": 1000,
+  "languages": ["en", "fr", "sw"],
+  "questions": []
+}

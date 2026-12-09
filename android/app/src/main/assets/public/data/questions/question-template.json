@@ -1,0 +1,25 @@
+{
+  "id": "PRI1-MATH-0001",
+  "grade": "1ère primaire",
+  "s": "Mathematics",
+  "topic": "Numbers",
+  "difficulty": "easy",
+  "q": [
+    "English question goes here",
+    "La question en français va ici",
+    "Swali la Kiswahili hapa"
+  ],
+  "a": [
+    ["Answer 1", "Answer 2", "Answer 3", "Answer 4"],
+    ["Réponse 1", "Réponse 2", "Réponse 3", "Réponse 4"],
+    ["Jibu 1", "Jibu 2", "Jibu 3", "Jibu 4"]
+  ],
+  "c": 0,
+  "e": [
+    "Explanation in English",
+    "Explication en français",
+    "Maelezo kwa Kiswahili"
+  ],
+  "source": "Curriculum document, chapter and page",
+  "verified": false
+}
