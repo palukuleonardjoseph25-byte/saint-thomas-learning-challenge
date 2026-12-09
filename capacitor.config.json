@@ -1,0 +1,6 @@
+{
+  "appId": "cd.cssaintthomas.learningchallenge",
+  "appName": "Saint Thomas Learning Challenge",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

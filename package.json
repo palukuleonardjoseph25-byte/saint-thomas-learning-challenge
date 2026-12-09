@@ -1,0 +1,21 @@
+{
+  "name": "saint-thomas-learning-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trilingual learning challenge for Complexe Scolaire Saint Thomas",
+  "scripts": {
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/core": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1"
+  },
+  "capacitorConfig": {
+    "appId": "cd.cssaintthomas.learningchallenge"
+  }
+}
