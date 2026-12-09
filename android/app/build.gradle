@@ -4,7 +4,7 @@ android {
     namespace "cd.cssaintthomas.learningchallenge"
     compileSdk rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "cd.cssaintthomas.learningchallenge"
+        applicationId "cd.cssaintthomas.learningchallenge.new"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
